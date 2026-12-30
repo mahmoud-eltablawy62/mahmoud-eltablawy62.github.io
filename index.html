@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud Eltablawy — Full Stack / .NET Developer</title>
+  <meta name="description" content="Portfolio of Mahmoud Eltablawy, Senior Backend C# / .NET Developer specializing in distributed systems, Clean Architecture, ASP.NET Core Web API, and high-concurrency SQL/MySQL engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>ME<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+        <span class="logo-text">Eltablawy</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Systems</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-primary">
+          <span>Hire Me</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot"></span>
+            <span>Full Stack Developer • Available for Remote Roles</span>
+          </div>
+
+          <h1 class="hero-title reveal" style="--delay: 0.08s">
+            Mahmoud <span class="gradient-text">Eltablawy</span>
+          </h1>
+
+          <p class="hero-role reveal" style="--delay: 0.16s">
+            <span class="mono-tag">Full Stack Developer / .NET Developer</span>
+            <span class="role-divider">•</span>
+            <span class="typing-wrapper" id="typingText">Clean Architecture &amp; FinTech Systems</span><span class="typing-cursor">|</span>
+          </p>
+
+          <p class="hero-desc reveal" style="--delay: 0.24s">
+            Engineering mission-critical RESTful APIs, distributed backend services, and high-concurrency relational databases with <strong>.NET 8</strong>, <strong>ASP.NET Core</strong>, and <strong>SQL Server / MySQL</strong>.
+          </p>
+
+          <div class="hero-cta reveal" style="--delay: 0.32s">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>Explore Systems</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 17 9.2-9.2M17 17V7H7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost magnetic">
+              <span>Get in Touch</span>
+            </a>
+            <div class="social-inline">
+              <a href="https://github.com/mahmoud-eltablawy62" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/mahmoud-eltablawy-01893423a/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn" title="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal / API Spec Card -->
+        <div class="hero-visual reveal" style="--delay: 0.25s">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="terminal-tabs" role="tablist">
+                <button class="t-tab active" data-tab="profile" role="tab" aria-selected="true">Program.cs</button>
+                <button class="t-tab" data-tab="metrics" role="tab" aria-selected="false">health.json</button>
+              </div>
+            </div>
+            <div class="terminal-body">
+              <pre class="code-block active" id="tab-profile"><code><span class="c-kw">var</span> builder = WebApplication.<span class="c-fn">CreateBuilder</span>(args);
+
+builder.Services
+  .<span class="c-fn">AddCleanArchitecture</span>()
+  .<span class="c-fn">AddHighConcurrencyDb</span>(<span class="c-str">"SQLServer;MySQL"</span>)
+  .<span class="c-fn">AddFinTechSecurity</span>(rbac: <span class="c-kw">true</span>);
+
+<span class="c-com">// Engineer Profile</span>
+<span class="c-kw">var</span> engineer = <span class="c-kw">new</span> <span class="c-type">BackendArchitect</span>
+{
+  Name = <span class="c-str">"Mahmoud Eltablawy"</span>,
+  Stack = [<span class="c-str">".NET 8"</span>, <span class="c-str">"C#"</span>, <span class="c-str">"EF Core"</span>, <span class="c-str">"WebSockets"</span>],
+  Location = <span class="c-str">"Cairo, Egypt"</span>,
+  Uptime = <span class="c-num">99.9</span>
+};</code></pre>
+
+              <pre class="code-block" id="tab-metrics"><code>{
+  <span class="c-key">"status"</span>: <span class="c-str">"Healthy"</span>,
+  <span class="c-key">"runtime"</span>: <span class="c-str">".NET 8.0 LTS"</span>,
+  <span class="c-key">"benchmarks"</span>: {
+    <span class="c-key">"queryLatencyReduction"</span>: <span class="c-str">"-40%"</span>,
+    <span class="c-key">"serverThroughputBoost"</span>: <span class="c-str">"+35%"</span>,
+    <span class="c-key">"platformAvailability"</span>: <span class="c-str">"99.9%"</span>
+  },
+  <span class="c-key">"cloud"</span>: [<span class="c-str">"Google Cloud"</span>, <span class="c-str">"Azure"</span>, <span class="c-str">"Docker"</span>],
+  <span class="c-key">"architecture"</span>: <span class="c-str">"Clean Architecture + SOLID"</span>
+}</code></pre>
+            </div>
+            <div class="terminal-footer">
+              <span class="status-ok">● 200 OK</span>
+              <span class="latency">Latency: 12ms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact Metrics Strip -->
+      <div class="container metrics-strip reveal" style="--delay: 0.4s">
+        <div class="metric-item">
+          <div class="metric-value"><span class="counter" data-target="3">0</span>+</div>
+          <div class="metric-label">Years Experience</div>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <div class="metric-value"><span class="counter" data-target="40">0</span>%</div>
+          <div class="metric-label">Query Latency Cut</div>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <div class="metric-value"><span class="counter" data-target="35">0</span>%</div>
+          <div class="metric-label">Throughput Boost</div>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <div class="metric-value"><span class="counter" data-target="99.9" data-decimals="1">0</span>%</div>
+          <div class="metric-label">Platform Availability</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / Overview</span>
+          <h2 class="section-title">Engineering Scalable Backends</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <p class="about-lead">
+              Results-oriented <strong>Senior Backend C# / .NET Developer</strong> with 3+ years of experience designing, optimizing, and maintaining distributed systems and mission-critical RESTful APIs.
+            </p>
+            <p class="about-body">
+              I specialize in <strong>C# (.NET 8, .NET Core, .NET Framework)</strong>, <strong>ASP.NET Core Web API</strong>, <strong>Entity Framework Core</strong>, and <strong>LINQ</strong>—strictly adhering to Clean Architecture, OOP, and SOLID principles. On the data layer, I engineer normalized relational schemas, execution plan optimizations, and high-concurrency transactions across <strong>MySQL</strong> and <strong>Microsoft SQL Server</strong>.
+            </p>
+            <p class="about-body">
+              Experienced in cloud-hosted environments (<strong>Google Cloud Platform</strong>, <strong>Azure</strong>), technical architecture documentation (OpenAPI/Swagger), and systematic production debugging in fast-paced remote Agile teams.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal" style="--delay: 0.12s">
+            <div class="highlight-box glass-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h3>Clean Architecture</h3>
+                <p>Modular dependency injection, repository patterns, and maintainable enterprise codebases.</p>
+              </div>
+            </div>
+
+            <div class="highlight-box glass-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </div>
+              <div>
+                <h3>Database Performance</h3>
+                <p>Execution plan tuning, indexing strategies, and deadlock-free high-concurrency transactions.</p>
+              </div>
+            </div>
+
+            <div class="highlight-box glass-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <div>
+                <h3>Real-Time &amp; FinTech</h3>
+                <p>Banking security standards, WebSockets, async event-driven pipelines, and resilient webhooks.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Career</span>
+          <h2 class="section-title">Professional Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Role 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="job-title">Senior Backend C# / .NET Developer</h3>
+                  <p class="job-company">DIS <span class="company-sub">(FinTech &amp; Enterprise Banking Solutions)</span></p>
+                </div>
+                <div class="job-meta">
+                  <span class="badge badge-active">Jan 2025 – Present</span>
+                  <span class="job-location">Amman, Jordan (Remote)</span>
+                </div>
+              </div>
+              <ul class="job-bullets">
+                <li>Engineered core backend microservices and RESTful APIs for <strong>Banque Misr &amp; major banks</strong> using C#, ASP.NET Core Web API, and .NET 8 under enterprise banking security standards.</li>
+                <li>Designed normalized schemas and optimized stored procedures, views, and execution plans in <strong>MySQL &amp; SQL Server</strong>, cutting query latency by <strong>40%</strong> on heavy transaction datasets.</li>
+                <li>Architected integration patterns connecting legal/banking engines with third-party web services, financial notifications, and async message handlers.</li>
+                <li>Authored OpenAPI/Swagger specs and data flow diagrams while resolving concurrency deadlocks and memory leaks to sustain <strong>99.9% platform availability</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="job-title">Backend C# / .NET Developer</h3>
+                  <p class="job-company">SoficoPharm</p>
+                </div>
+                <div class="job-meta">
+                  <span class="badge">Jan 2024 – Dec 2024</span>
+                  <span class="job-location">Tanta, Egypt</span>
+                </div>
+              </div>
+              <ul class="job-bullets">
+                <li>Designed and deployed scalable multi-tier backend services and enterprise portals using C#, ASP.NET Core, Entity Framework Core, and LINQ, boosting server throughput by <strong>35%</strong>.</li>
+                <li>Engineered normalized MySQL &amp; SQL Server schemas with fine-tuned queries, triggers, and transactions for high concurrent read/write consistency.</li>
+                <li>Constructed and consumed secure RESTful APIs for third-party logistics tracking, inventory management, and ERP data pipelines.</li>
+                <li>Established structured logging and proactive debugging procedures to eliminate bottlenecks and minimize production downtime.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="job-title">Software Engineer Trainee</h3>
+                  <p class="job-company">Information Technology Institute (ITI)</p>
+                </div>
+                <div class="job-meta">
+                  <span class="badge">Jun 2023 – Sep 2023</span>
+                  <span class="job-location">Tanta, Egypt</span>
+                </div>
+              </div>
+              <ul class="job-bullets">
+                <li>Completed an intensive 3-month advanced track focused on C#, .NET, ASP.NET Core Web API, OOP, Design Patterns, and Relational Database Engineering.</li>
+                <li>Built end-to-end backend solutions applying SOLID principles, repository patterns, Async/Await concurrency, and database optimization.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlighted Systems & Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Architecture</span>
+          <h2 class="section-title">Highlighted Backend &amp; System Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-header">
+              <span class="project-category">FinTech &amp; Banking</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3 class="project-title">Legal Pro — Enterprise Banking &amp; Dispute Engine</h3>
+            <p class="project-desc">
+              Mission-critical backend modules and secure RESTful Web APIs powering legal dispute tracking and asset sequestration for major financial institutions including <strong>Banque Misr</strong> and <strong>NBK</strong>.
+            </p>
+            <ul class="project-points">
+              <li>Complex transactional stored procedures with strict audit compliance.</li>
+              <li>Execution plan analysis &amp; index tuning eliminating table locks under heavy traffic.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>C#</span>
+              <span>ASP.NET Core Web API</span>
+              <span>Clean Architecture</span>
+              <span>SQL Server / MySQL</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" style="--delay: 0.08s">
+            <div class="project-header">
+              <span class="project-category">Enterprise Cloud</span>
+              <span class="project-index">02</span>
+            </div>
+            <h3 class="project-title">Agadir Enterprise Cloud Platform &amp; Billing Engine</h3>
+            <p class="project-desc">
+              Clean Architecture backend service layers and RESTful APIs powering automated invoicing, 15% VAT tax calculations, and Role-Based Access Control (RBAC).
+            </p>
+            <ul class="project-points">
+              <li>Normalized MySQL schemas &amp; optimized data access for high-frequency transactions.</li>
+              <li>OpenAPI/Swagger contracts for automated client synchronization.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>.NET 8</span>
+              <span>ASP.NET Core Web API</span>
+              <span>MySQL</span>
+              <span>RBAC &amp; Swagger</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal" style="--delay: 0.16s">
+            <div class="project-header">
+              <span class="project-category">Event-Driven Logistics</span>
+              <span class="project-index">03</span>
+            </div>
+            <h3 class="project-title">Flying Arrow — Real-Time Dispatch &amp; Webhook Engine</h3>
+            <p class="project-desc">
+              Asynchronous event-driven backend services handling live driver dispatching, geo-location tracking, and automated parcel status updates.
+            </p>
+            <ul class="project-points">
+              <li>High-throughput third-party webhook ingestion with resilient retry mechanisms.</li>
+              <li>Structured error logging and efficient relational persistence.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>C# / .NET</span>
+              <span>WebSockets</span>
+              <span>Webhooks</span>
+              <span>Async Pipelines</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-card reveal" style="--delay: 0.24s">
+            <div class="project-header">
+              <span class="project-category">Real-Time Systems</span>
+              <span class="project-index">04</span>
+            </div>
+            <h3 class="project-title">BingoApp — Real-Time Communication &amp; Session Engine</h3>
+            <p class="project-desc">
+              Low-latency backend communication services for simultaneous user session management and consistent real-time state synchronization.
+            </p>
+            <ul class="project-points">
+              <li>Sub-second relational storage state updates under high concurrent connections.</li>
+              <li>Combined WebSocket streams with RESTful control endpoints.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>C#</span>
+              <span>.NET WebSockets</span>
+              <span>MySQL / SQL Server</span>
+              <span>High Concurrency</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Stack</span>
+          <h2 class="section-title">Technical Arsenal</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group glass-card reveal">
+            <h3 class="skill-group-title">Languages &amp; Frameworks</h3>
+            <div class="skill-pills">
+              <span class="pill">C# (.NET 8 / Core / Framework)</span>
+              <span class="pill">ASP.NET Core Web API</span>
+              <span class="pill">ASP.NET MVC</span>
+              <span class="pill">Entity Framework Core</span>
+              <span class="pill">LINQ &amp; Dapper</span>
+              <span class="pill">SQL</span>
+              <span class="pill">JavaScript (ES6+)</span>
+              <span class="pill">HTML5 / CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card reveal" style="--delay: 0.08s">
+            <h3 class="skill-group-title">Databases &amp; Optimization</h3>
+            <div class="skill-pills">
+              <span class="pill">MySQL</span>
+              <span class="pill">Microsoft SQL Server</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">Stored Procedures &amp; Triggers</span>
+              <span class="pill">Execution Plan Analysis</span>
+              <span class="pill">Indexing Strategies</span>
+              <span class="pill">High-Concurrency Transactions</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card reveal" style="--delay: 0.16s">
+            <h3 class="skill-group-title">Architecture &amp; APIs</h3>
+            <div class="skill-pills">
+              <span class="pill">Clean Architecture</span>
+              <span class="pill">SOLID Principles &amp; OOP</span>
+              <span class="pill">Design Patterns</span>
+              <span class="pill">Dependency Injection</span>
+              <span class="pill">Microservices Fundamentals</span>
+              <span class="pill">Async/Await Concurrency</span>
+              <span class="pill">RESTful APIs &amp; Webhooks</span>
+              <span class="pill">Swagger / OpenAPI</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card reveal" style="--delay: 0.24s">
+            <h3 class="skill-group-title">Cloud, Quality &amp; Reliability</h3>
+            <div class="skill-pills">
+              <span class="pill">Google Cloud Platform (GCP)</span>
+              <span class="pill">Microsoft Azure</span>
+              <span class="pill">Microsoft IIS</span>
+              <span class="pill">Docker &amp; CI/CD</span>
+              <span class="pill">Unit Testing (xUnit, NUnit)</span>
+              <span class="pill">Git &amp; GitHub</span>
+              <span class="pill">Performance Profiling</span>
+              <span class="pill">Agile / Scrum</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education Strip -->
+        <div class="education-card glass-card reveal">
+          <div class="edu-left">
+            <span class="section-tag">Education</span>
+            <h3>B.Sc. in Computer Science</h3>
+            <p>Faculty of Computers and Information Technology — <strong>Tanta University</strong></p>
+          </div>
+          <div class="edu-right">
+            <div class="edu-badge">GPA: 3.4 / 4.0 (Very Good with Honors)</div>
+            <span class="edu-date">Aug 2020 – Aug 2024 • Arabic (Native) | English (Professional)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper glass-card reveal">
+          <div class="contact-info">
+            <span class="section-tag">05 / Connect</span>
+            <h2 class="section-title">Let's Build Something Reliable</h2>
+            <p class="contact-desc">
+              Looking for a Senior Backend .NET Engineer for your team, FinTech platform, or distributed system? Reach out directly—I'm open to remote opportunities and technical collaborations.
+            </p>
+
+            <div class="contact-methods">
+              <button class="contact-row copy-btn" data-copy="mahmoudeltablawy702@gmail.com" title="Click to copy email">
+                <span class="c-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span class="c-text">mahmoudeltablawy702@gmail.com</span>
+                <span class="copy-hint">Copy</span>
+              </button>
+
+              <button class="contact-row copy-btn" data-copy="+966579700982" title="Click to copy phone">
+                <span class="c-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span class="c-text">+966 57 970 0982</span>
+                <span class="copy-hint">Copy</span>
+              </button>
+
+              <div class="contact-row static-row">
+                <span class="c-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span class="c-text">Cairo, Egypt</span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://www.linkedin.com/in/mahmoud-eltablawy-01893423a/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+              <a href="https://github.com/mahmoud-eltablawy62" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name or company" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your backend architecture or role..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full magnetic">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mahmoud Eltablawy. Engineered with Clean Code.</p>
+      <a href="#hero" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
